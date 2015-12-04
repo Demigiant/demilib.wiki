@@ -10,25 +10,23 @@ A library with various UnityEditor utils, plus GUI methods to draw nicer Editor 
 ####DemiLib
 Integrates with DemiEditor to allow customization of colors. Uses custom Skin and Color structs that return the correct value depending on Unity's skin (normal or dark)
 
-##Extra libraries
+##Extra libraries (Unity 5 or later)
 Extra Libraries are independent from each other, but may require the Core libraries (DemiLib and DemiEditor).
 ###DeAudio/DeAudioEditor
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
-*Unity 5 or later - requires Core libraries and DOTween*  
+*Requires Core libraries and DOTween*  
 Audio manager.
 ###Debugging
-*Unity 4.6 or later - requires Core libraries*  
+*Requires Core libraries*  
 A barebone debug library.
 ###DeEditorTools
-*Unity 5 or later - requires Core libraries*  
+*Requires Core libraries*  
 Miscellaneous editor panels.
 #####DeEditorTools > Scenes Panel
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
 *Open from Tools > Demigiant > Scenes Panel*  
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
-*Unity 5 or later*  
 Miscellaneous runtime extensions.
 ###DeUtils
-*Unity 5 or later*  
 Miscellaneous runtime utilities.
