@@ -1,0 +1,15 @@
+#Instructions
+- Unpack the content of the ZIP you download as it is in your Unity project, so that it ends inside a Demigiant directory. You can move it around, but always keep Demigiant and DemiLib stuff inside the same directory, so you won't end up having multiple copies of the same packages lying around.
+- If later you want to add more DemiLib stuff/configurations, just overwrite the existing DemiLib directory in your project with the one you'll find inside the ZIP.
+
+**IMPORTANT**  
+If you have **DOTween Pro** in your project, and you're importing a configuration that requires DemiLib core, first delete (not simply overwrite) the DemiLib folder that DOTween Pro already put in your project, since it's an old version with a different directory layout.
+
+#Downloads
+##Complete version
+[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/Complete.zip?raw=true)
+##Separate Configurations
+[DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (also requires DOTween to be installed)  
+[DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true)  
+[DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true)  
+[DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true)  
