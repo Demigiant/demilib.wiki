@@ -1,2 +1,3 @@
-[Home](https://github.com/Demigiant/demilib/wiki)  
-[Downloads](https://github.com/Demigiant/demilib/wiki/Downloads)  
+[[Home|Home]]  
+[[Downloads|Downloads]]  
+[[DeAudio|DeAudio]]  
