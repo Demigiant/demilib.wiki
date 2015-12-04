@@ -31,4 +31,5 @@ Depending on the parameters passed, sets the global volume, the volume of a soun
 Returns the DeAudioGroup with the given ID, or NULL if there is none.
 
 **void DeAudioManager.Fade[Sources]Out/In/To(*parameters*)**  
+**void DeAudioManager.CrossFade(*parameters*)**  
 Depending on the parameters passed, fades the given global/group/clip/sources to the given volume, with options to stop clips when their volume reaches 0 and callbacks.
