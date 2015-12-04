@@ -2,10 +2,11 @@
 
 > [[Download|Downloads]]
 
-![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)
+
 *Requires Core libraries*  
 
-Open it from *Tools > Demigiant > Scenes Panel*  
+**Open it from "*Tools > Demigiant > Scenes Panel*"**
 
 A dockable panel with all scenes in the build.
 
