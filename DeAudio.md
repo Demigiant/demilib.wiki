@@ -2,8 +2,10 @@
 
 > [[Download|Downloads]]
 
-![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)
+
 *Requires Core libraries and DOTween*  
+
 A simple and straightforward Audio manager.
 
 ##DeAudioManager
