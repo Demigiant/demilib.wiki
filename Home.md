@@ -2,7 +2,7 @@
 Various utility libraries for Unity (alpha).  
 Developed by Daniele Giardini - http://www.demigiant.com
 
-**You can get it all, or only single configurations, from the [downloads folder](downloads).**
+**You can get it all, or only single configurations, from the [[downloads section|Downloads]].**
 
 ##Core libraries (Unity 4.6 or later)
 ####DemiEditor
