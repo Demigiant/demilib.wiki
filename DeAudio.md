@@ -16,7 +16,9 @@ If you don't care about having separate audio groups, just call `DeAudioManager.
 You can use *DeAudioClipData* objects in your classes to store more info about an audio file (like volume, pitch, and DeAudioGroup). If public and inside a MonoBehaviour, the default Inspector will render them in a special mode that shows all available properties.
 
 ##API
-*I'll write more about it later, but Intellisense will help you for now, so here's just the basics*
+*I'll write more about it later, but Intellisense will help you for now, so here's just the basics.*
+
+*DeAudioManager* has a bunch of static methods to control global settings, groups, or clips. You can also directly use methods on sound groups (*DeAudioGroup*) or sources (*DeAudioSource*).
 
 **DeAudioSource DeAudioManager.Play(*parameters*)**  
 Plays a clip or a DeAudioClipData object, with options for setting the sound group, volume, etc. Returns the DeAudioSource used to play it.
