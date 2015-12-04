@@ -2,4 +2,4 @@
 [[Downloads|Downloads]]
 
 [[DeAudio|DeAudio]]  
-[[ScenesPanel|DeEditorTools_ScenesPanel]]  
+[[DeEditorTools > Scenes Panel|DeEditorTools_ScenesPanel]]  
