@@ -24,7 +24,6 @@ A barebone debug library, which I plan to expand later.
 Miscellaneous editor panels.
 #####DeEditorTools > Scenes Panel
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
-*Open from Tools > Demigiant > Scenes Panel*  
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
