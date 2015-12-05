@@ -18,7 +18,7 @@ Extra Libraries are independent from each other, but may require the Core librar
 Audio manager.
 ###Debugging
 *Requires Core libraries*  
-A barebone debug library.
+A barebone debug library, which I plan to expand later.
 ###DeEditorTools
 *Requires Core libraries*  
 Miscellaneous editor panels.
@@ -27,6 +27,6 @@ Miscellaneous editor panels.
 *Open from Tools > Demigiant > Scenes Panel*  
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
-Miscellaneous runtime extensions.
+Miscellaneous runtime extensions. Very barebone for now.
 ###DeUtils
-Miscellaneous runtime utilities.
+Miscellaneous runtime utilities. Very barebone for now.
