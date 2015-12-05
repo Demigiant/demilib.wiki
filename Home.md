@@ -22,7 +22,7 @@ A barebone debug library, which I plan to expand later.
 ###DeEditorTools
 *Requires Core libraries*  
 Miscellaneous editor panels.
-#####DeEditorTools > Scenes Panel [[Wiki|DeEditorTools_ScenesPanel]]
+#####DeEditorTools > Scenes Panel - [[Wiki Page|DeEditorTools_ScenesPanel]]
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
