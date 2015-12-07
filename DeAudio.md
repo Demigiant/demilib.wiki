@@ -13,7 +13,10 @@ A simple and straightforward Audio manager.
 ###Mode A
 Store it as a prefab and load it at runtime. Used to create and setup all the audio groups (DeAudioGroup) you will use.
 ###Mode B
-If you don't care about having separate audio groups, just call `DeAudioManager.Init()` to initialize it, and then `DeAudioManager.Play(parameters)` to play an audio file.
+If you don't care about having separate audio groups, just call `DeAudioManager.Init()` to initialize it, and then `DeAudioManager.Play(parameters)` to play an audio file in the default global group.
+###Mode C
+Create a DeAudioManger with a selection of groups and options via API at runtime, using  
+`DeAudioManager.Init(DeAudioGroup[] audioGroups)`
 
 ##DeAudioClipData
 You can use *DeAudioClipData* objects in your classes to store more info about an audio file (like volume, pitch, and DeAudioGroup). If public and inside a MonoBehaviour, the default Inspector will render them in a special mode that shows all available properties.
