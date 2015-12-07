@@ -19,6 +19,8 @@ Create a DeAudioManager with a selection of groups and options completely via AP
 ```csharp
 // Example
 DeAudioManager.Init(new[] {
+   // DeAudioGroup constructor parameters:
+   // groupId, volume, maxSources, preallocate, recycle, mixerGroup
    new DeAudioGroup(DeAudioGroupId.Music, 1, 4, 2),
    new DeAudioGroup(DeAudioGroupId.FX, 1),
 });
