@@ -16,7 +16,7 @@ Store it as a prefab and load it at runtime. Used to create and setup all the au
 If you don't care about having separate audio groups, just call `DeAudioManager.Init()` to initialize it, and then `DeAudioManager.Play(parameters)` to play an audio file in the default global group.
 ###Mode C
 Create a DeAudioManager with a selection of groups and options completely via API at runtime, using `DeAudioManager.Init(DeAudioGroup[] audioGroups)`.  
-```
+```csharp
 // Example
 DeAudioManager.Init(new[] {
    new DeAudioGroup(DeAudioGroupId.Music, 1, 4, 2),
