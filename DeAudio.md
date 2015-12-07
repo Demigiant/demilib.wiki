@@ -7,7 +7,7 @@
 
 *Requires Core libraries and DOTween*  
 
-A simple and straightforward Audio manager.
+A simple and straightforward Audio manager, which manages and automatically deals with the creation of required *AudioSources* (according to the options you set), and comes with global/group/clip volume controls, fade effects, and more.
 
 ##DeAudioManager
 ###Mode A
