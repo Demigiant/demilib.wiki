@@ -2,7 +2,8 @@
 
 > [[Download|Downloads]]
 
-![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeAudioManager_runtimeInspector.gif)
 
 *Requires Core libraries and DOTween*  
 
