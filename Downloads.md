@@ -7,10 +7,12 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 
 #Downloads
 ##Complete version
-Includes every DemiLib tool  
+*Includes every DemiLib tool*
+
 [DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/Complete.zip?raw=true)
 ##Separate Configurations
-These configurations include only what you need to run a specific set of tools  
+*These configurations include only what you need to run a specific set of tools*
+
 [DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (also requires DOTween to be installed)  
 [DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true)  
 [DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true)  
