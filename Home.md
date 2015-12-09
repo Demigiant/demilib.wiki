@@ -19,7 +19,7 @@ Audio manager.
 ###Debugging
 *Requires Core libraries*  
 A barebone debug library, which I plan to expand later.
-###DeEditorTools
+###DeEditorTools (Unity 5.3 or later)
 *Requires Core libraries*  
 Miscellaneous editor panels.
 #####DeEditorTools > Scenes Panel - [[Wiki Page|DeEditorTools_ScenesPanel]]
