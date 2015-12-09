@@ -4,7 +4,7 @@
 
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)
 
-*Requires Core libraries*  
+*Unity 5.3 or later - Requires Core libraries*  
 
 **Open it from "*Tools > Demigiant > Scenes Panel*"**
 
