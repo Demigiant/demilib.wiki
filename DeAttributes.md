@@ -1,0 +1,24 @@
+#DeAttributes
+
+> [[Download|Downloads]] (included in Core libraries)
+
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAttributes_examples.png) 
+
+*Included in Core libraries* 
+
+A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
+
+#Usage
+Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.
+
+##Class Attributes
+**[DeScriptExecutionOrder]** Allows to set the script execution order of a MonoBehaviour directly via code.
+
+##Decorator Attributes
+**[DeComment]** Writes a comment with options for color, background color and margins.  
+**[DeDivider]** Draws a divider with options for size, color and margins.  
+**[DeHeader]** Draws a header label with options for color, background color, size and alignment.
+
+##Property Attributes
+**[DeColoredLabel]** Colors the label (text and background) of the property.  
+**[DeConditional]** Hides or disables a property based on the given conditions.  
