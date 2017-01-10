@@ -15,6 +15,9 @@ Extra Libraries are independent from each other, but may require the Core librar
 ###De2D
 *Requires Core libraries*  
 Miscellaneous components useful for 2D (like De2DCamera and De2DAutosorter).
+###DeAttributes - [[Wiki Page|DeAttributes]]
+*Included in Core libraries*  
+A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
 ###DeAudio/DeAudioEditor - [[Wiki Page|DeAudio]]
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
 *Requires Core libraries and DOTween*  
