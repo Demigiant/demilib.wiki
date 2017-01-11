@@ -7,7 +7,9 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 
 #Downloads
 ##Complete version
-[DemiLib Full (includes Core with DeAttributes + all tools)](https://github.com/Demigiant/demilib/blob/develop/downloads/Complete.zip?raw=true)
+[DemiLib Full (includes Core with DeAttributes + all tools)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true)
+##Core only
+[DemiLib Core (includes DeAttributes and DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true)
 ##Separate Configurations
 *These configurations include only what you need to run a specific set of tools*
 
