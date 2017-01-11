@@ -25,4 +25,4 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **[DeConditional]** Hides or disables a property based on the given conditions.  
 
 ##Special Attributes
-**[DeButton]** Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
+**[DeButton]** *Behaves as a Decorator*. Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
