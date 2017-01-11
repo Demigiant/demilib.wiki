@@ -19,10 +19,9 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **[DeComment]** Writes a comment with options for color, background color and margins.  
 **[DeDivider]** Draws a divider with options for size, color and margins.  
 **[DeHeader]** Draws a header label with options for color, background color, size and alignment.
+###Special Decorators Attributes
+**[DeButton]** *Behaves as a Decorator*. Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
 
 ##Property Attributes
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
-
-##Special Attributes
-**[DeButton]** *Behaves as a Decorator*. Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
