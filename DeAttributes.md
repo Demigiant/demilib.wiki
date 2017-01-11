@@ -6,10 +6,11 @@
 
 *Included in Core libraries* 
 
-A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
+A series of class/property/decorator attributes to make nicer Inspectors or to set class options. All attributes are placed directly inside a MonoBehaviour, and don't require custom Inspectors/Editors.
 
 #Usage
-Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.
+Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.  
+[Here's an example class](https://github.com/Demigiant/demilib/blob/develop/DemiLib.UnityTests.Unity5/Assets/_Examples/DeAttributes/DeAttributesExample.cs) that shows their usage.
 
 ##Class Attributes
 **[DeScriptExecutionOrder]** Allows to set the script execution order of a MonoBehaviour directly via code.
