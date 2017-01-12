@@ -14,7 +14,7 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **NOTE:** still BETA, the APIs might change.
 
 ##Class Attributes
-*Used over class declarations. Only one attributes of the same type per class.*  
+*Used over class declarations. Only one attribute of the same type per class.*  
 **[DeScriptExecutionOrder]** Allows to set the script execution order of a MonoBehaviour directly via code.
 
 ##Decorator Attributes
@@ -27,7 +27,7 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **[DeButton]** Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
 
 ##Property Attributes
-*Used over serialized fields. Only one attribute of the same type per field.*  
+*Used over serialized fields. Only one per field.*  
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
 **[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
