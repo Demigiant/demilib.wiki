@@ -30,6 +30,7 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 *Used over serialized fields. Only one attribute of the same type per field.*  
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
+**[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
 
 ##Method Attributes
 *Used over class methods. Multiple attributes of the same type are allowed.*  
