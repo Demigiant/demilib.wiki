@@ -25,3 +25,6 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 ##Property Attributes
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
+
+##Method Attributes
+**[DeMethodButton]** Draws a button that calls the given method with the given parameters. Can be placed multiple times over the same method (in case you want to call it with different parameters).
