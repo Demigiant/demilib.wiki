@@ -13,18 +13,23 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 [Here's an example class](https://github.com/Demigiant/demilib/blob/develop/DemiLib.UnityTests.Unity5/Assets/_Examples/DeAttributes/DeAttributesExample.cs) that shows their usage.
 
 ##Class Attributes
+*Used over class declarations. Only one attributes of the same type per class.*  
 **[DeScriptExecutionOrder]** Allows to set the script execution order of a MonoBehaviour directly via code.
 
 ##Decorator Attributes
+*Used over serialized fields. Multiple attribute of the same type are allowed.*  
 **[DeComment]** Writes a comment with options for color, background color and margins.  
 **[DeDivider]** Draws a divider with options for size, color and margins.  
 **[DeHeader]** Draws a header label with options for color, background color, size and alignment.
 ###Special Decorator Attributes
+*Used over serialized fields. Multiple attributes of the same type are allowed.*  
 **[DeButton]** Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
 
 ##Property Attributes
+*Used over serialized fields. Only one attribute of the same type per field.*  
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
 
 ##Method Attributes
+*Used over class methods. Multiple attributes of the same type are allowed.*  
 **[DeMethodButton]** Draws a button that calls the given method with the given parameters. Can be placed multiple times over the same method (in case you want to call it with different parameters).
