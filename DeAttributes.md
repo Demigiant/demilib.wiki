@@ -27,9 +27,9 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **[DeDisabled]** If the given condition is met, disables its related field. Works like *DeConditional*, but can be combined with other attributes.  
 ###Group Decorator Attributes
 **[DeBeginDisabled]** If the given condition is met, disables all following fields until a *DeEndDisabled* is found.  
-**[DeEndDisabled]** Ends a conditionally disabled group started with *DeBeginDisabled*. The disabled group will include the field over which this attribute is placed.  
+└ **[DeEndDisabled]** Ends a conditionally disabled group started with *DeBeginDisabled*. The disabled group will include the field over which this attribute is placed.  
 **[DeBeginGroup]** Groups all following fields inside a box-styled skin, until a *DeEndGroup* is found.  
-**[DeEndGroup]** Ends a group started with *DeBeginGroup*. The group will include the field over which this attribute is placed.  
+└ **[DeEndGroup]** Ends a group started with *DeBeginGroup*. The group will include the field over which this attribute is placed.  
 
 ##Property Attributes
 *Used over serialized fields. Only one per field.*  
