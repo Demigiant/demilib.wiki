@@ -19,12 +19,15 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 
 ##Decorator Attributes
 *Used over serialized fields. Multiple attribute of the same type are allowed.*  
-**[DeComment]** Writes a comment with options for color, background color and margins.  
+**[DeComment]** Writes a comment with options for color, background color and margins. Supports rich-text.  
 **[DeDivider]** Draws a divider with options for size, color and margins.  
 **[DeHeader]** Draws a header label with options for color, background color, size and alignment.
 ###Special Decorator Attributes
 *Used over serialized fields. Multiple attributes of the same type are allowed.*  
 **[DeButton]** Draws a button that calls the given method with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
+###Group Decorator Attributes
+**[DeBeginDisabled]** If the given condition is met, disables all following fields until a *DeEndDisabled* is found.  
+**[DeEndDisabled]** Ends a conditionally disabled group started with *DeBeginDisabled*. The disabled group will include the field over which this attribute is placed.
 
 ##Property Attributes
 *Used over serialized fields. Only one per field.*  
