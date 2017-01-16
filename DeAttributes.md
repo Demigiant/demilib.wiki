@@ -26,6 +26,7 @@ Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attribut
 **[DeButton]** Draws a button that calls the given method of the given class with the given parameters, with options for color shades and position. You can place as many DeButton as you want under each other, as long as after the last attribute (DeButton or not) there's a field.  
 **[DeDisabled]** If the given condition is met, disables its related field. Works like *DeConditional*, but can be combined with other attributes.  
 ###Group Decorator Attributes
+*NOTE: you can nest groups inside other groups (both of the same and of different types).*  
 **[DeBeginDisabled]** If the given condition is met, disables all following fields until a *DeEndDisabled* is found.  
 └ **[DeEndDisabled]** Ends a conditionally disabled group started with *DeBeginDisabled*. The disabled group will include the field over which this attribute is placed.  
 **[DeBeginGroup]** Groups all following fields inside a box-styled skin, until a *DeEndGroup* is found.  
