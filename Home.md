@@ -15,9 +15,6 @@ Extra Libraries are independent from each other, but may require the Core librar
 ###De2D
 *Requires Core libraries*  
 Miscellaneous components useful for 2D (like De2DCamera and De2DAutosorter).
-###DeInspektor - [[Wiki Page|DeInspektor]]
-*Requires Core libraries*  
-A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
 ###DeAudio/DeAudioEditor - [[Wiki Page|DeAudio]]
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
 *Requires Core libraries and DOTween*  
@@ -33,5 +30,8 @@ Miscellaneous editor panels.
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
+###DeInspektor - [[Wiki Page|DeInspektor]]
+*Requires Core libraries*  
+A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
 ###DeUtils
 Miscellaneous runtime utilities. Very barebone for now.
