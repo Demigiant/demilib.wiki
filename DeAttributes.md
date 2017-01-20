@@ -1,1 +1,1 @@
-Has become [[DeInspektor|DeInspektor]].
+Moved into [[DeInspektor|DeInspektor]].
