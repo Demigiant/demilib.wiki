@@ -1,10 +1,8 @@
-#DeAttributes
+#DeInspektor
 
-> [[Download|Downloads]] (included in Core libraries)
+> [[Download|Downloads]]  
 
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAttributes_examples.png) 
-
-*Included in Core libraries* 
 
 A series of class/property/decorator attributes to make nicer Inspectors or to set class options. All attributes are placed directly inside a MonoBehaviour, and don't require custom Inspectors/Editors.
 
