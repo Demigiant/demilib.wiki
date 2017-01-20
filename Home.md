@@ -30,7 +30,7 @@ Miscellaneous editor panels.
 A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
-###DeInspektor - [[Wiki Page|DeInspektor]]
+###DeInspektor (Unity 5.3 or later) - [[Wiki Page|DeInspektor]]
 *Requires Core libraries*  
 A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
 ###DeUtils
