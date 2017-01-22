@@ -5,7 +5,8 @@
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAttributes_examples.png)  
 
 ###Automatic Features
-*Can be disabled in Unity's Preferences.*
+*Extra Inspector features (can be disabled in Unity's Preferences).*  
+Features automatically implemented in all default Inspectors when DeInspektor is in your project.
 + **Advanced lists:** lists/arrays with header buttons (add element / clear list) and single element extra buttons (drag/delete/insert).
 
 ###Attributes
