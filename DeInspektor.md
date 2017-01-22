@@ -4,7 +4,9 @@
 
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAttributes_examples.png) 
 
-A series of class/property/decorator attributes to make nicer Inspectors or to set class options. All attributes are placed directly inside a MonoBehaviour, and don't require custom Inspectors/Editors.
+A series of class/property/decorator attributes to make nicer Inspectors or to set class options. All attributes are placed directly inside a MonoBehaviour, and don't require custom Inspectors/Editors.  
+Also implements the following extra auto-features (can be disabled in Unity's Preferences):
++ **Advanced lists:** lists/arrays with header buttons (add element / clear list) and single element extra buttons (drag/delete/insert).
 
 #Usage
 ###DeInspektor automatic features
