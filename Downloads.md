@@ -3,7 +3,7 @@
 - If later you want to add more DemiLib stuff/configurations, just overwrite the existing DemiLib directory in your project with the one you'll find inside the ZIP.
 
 **IMPORTANT**  
-If you have **DOTween Pro** in your project, and you're importing a configuration that requires DemiLib core, first delete (not simply overwrite) the DemiLib folder that DOTween Pro already put in your project, since it's an old version with a different directory layout.
+If you have **DOTween Pro** in your project, and you're importing a configuration that requires DemiLib core, first delete (not simply overwrite) the DemiLib folder that DOTween Pro already put in your project, since it might be an old version with a different directory layout.
 
 #Downloads
 ##Complete version
