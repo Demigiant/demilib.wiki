@@ -1,5 +1,5 @@
 #Instructions
-- Unpack the content of the ZIP you download as it is in your Unity project, so that it ends inside a Demigiant directory. You can move it around, but always keep Demigiant and DemiLib stuff inside the same directory, so you won't end up having multiple copies of the same packages lying around.
+- Unpack the content of the ZIP you download as it is in your Unity project, so that it ends inside a Demigiant directory. You can move it around, but always keep Demigiant and DemiLib stuff inside the same directory, so you won't end up having multiple copies of the same packages lying around (in case you're using other Demigiant stuff like DOTween).
 - If later you want to add more DemiLib stuff/configurations, just overwrite the existing DemiLib directory in your project with the one you'll find inside the ZIP.
 
 **IMPORTANT**  
