@@ -14,7 +14,7 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 *These configurations include only what you need to run a specific set of tools*
 
 [De2D (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/De2D_complete.zip?raw=true)  
-[DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (also requires DOTween to be installed)  
+[DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (also requires [DOTween](http://dotween.demigiant.com/) to be installed)  
 [DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true)  
 [DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true)  
 [DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true)  
