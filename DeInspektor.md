@@ -18,7 +18,7 @@ A series of **class/property/decorator attributes** to make nicer Inspectors or 
 Just place DeInspektor in your project and all auto-features will work (like custom lists).  
 **NOTE:** you can disable auto-features (and use only attributes) in Unity's *Preferences > DeInspektor*, by setting *Mode* to *Basic*.
 ###Attributes
-Import the `DG.DemiLib.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.  
+Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.  
 [Here's an example class](https://github.com/Demigiant/demilib/blob/develop/DemiLib.UnityTests.Unity5/Assets/_Examples/DeAttributes/DeAttributesExample.cs) that shows their usage (*it's the class that draws the Inspector in the image above—that is, if I updated the image recently*).  
 **NOTE: still BETA, the APIs might change.**
 
