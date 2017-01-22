@@ -8,6 +8,7 @@
 *Extra Inspector features (can be disabled in Unity's Preferences).*  
 Features automatically implemented in all default Inspectors when DeInspektor is in your project.
 + **Advanced lists:** lists/arrays with header buttons (add element / clear list) and single element extra buttons (drag/delete/insert).
++ **Change Component Order:** two buttons added on every non-custom component inspector header, that allow to move a component up or down in the gameObject sort order.
 
 ###Attributes
 *Added to class declarations/fields/methods.*  
@@ -16,7 +17,7 @@ A series of **class/property/decorator attributes** to make nicer Inspectors or 
 #Usage
 ###Automatic Features
 Just place DeInspektor in your project and all auto-features will work (like custom lists).  
-**NOTE:** you can disable auto-features (and use only attributes) in Unity's *Preferences > DeInspektor*, by setting *Mode* to *Basic*.
+**NOTE:** you can disable auto-features (and use only attributes) in Unity's *Preferences > DeInspektor*.
 ###Attributes
 Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attributes have XML comments to help you understand their usage.  
 [Here's an example class](https://github.com/Demigiant/demilib/blob/develop/DemiLib.UnityTests.Unity5/Assets/_Examples/DeAttributes/DeAttributesExample.cs) that shows their usage (*it's the class that draws the Inspector in the image above—that is, if I updated the image recently*).  
