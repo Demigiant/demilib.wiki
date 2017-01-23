@@ -47,6 +47,7 @@ Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attr
 *Used over serialized fields. Only one per field.*  
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
+**[DeEmptyAlert]** Only for object references: marks them in red if empty.  
 **[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
 
 #Method Attributes
