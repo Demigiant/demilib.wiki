@@ -1,5 +1,5 @@
 # DemiLib
-Various utility libraries for Unity (alpha). V2 of my previous utility libraries, [HOUnityLibs](https://code.google.com/archive/p/hounitylibs/).  
+Various utility libraries for Unity (alpha). V2 of my previous libs, [HOUnityLibs](https://code.google.com/archive/p/hounitylibs/).  
 Developed by Daniele Giardini - http://www.demigiant.com
 
 **You can get it all, or only single configurations, from the [[downloads section|Downloads]].**
