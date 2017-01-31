@@ -12,7 +12,7 @@ Integrates with DemiEditor to allow customization of colors. Uses custom Skin an
 
 ##Extra libraries (Unity 5 or later)
 Extra Libraries are independent from each other, but may require the Core libraries (DemiLib and DemiEditor).
-###De2D
+###De2D - [[Wiki Page|De2D]]
 *Requires Core libraries*  
 Miscellaneous components useful for 2D (like De2DCamera and De2DAutosorter).
 ###DeAudio/DeAudioEditor - [[Wiki Page|DeAudio]]
