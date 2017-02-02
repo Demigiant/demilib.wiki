@@ -4,5 +4,5 @@
 
 [[De2D|De2D]]  
 [[DeAudio|DeAudio]]  
-[[DeEditorTools > Scenes Panel|DeEditorTools_ScenesPanel]]  
+[[DeEditorTools|DeEditorTools]]  
 [[DeInspektor|DeInspektor]]  
