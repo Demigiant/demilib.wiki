@@ -17,5 +17,5 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 [DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (*Unity 5.0 or later*) (also requires [DOTween](http://dotween.demigiant.com/) to be installed)  
 [DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true) (*Unity 5.3 or later*)  
 [DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true) (*Unity 5.0 or later*)  
-[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true) (*Unity 5.0 or later*)  
+[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true) (*Unity 5.3 or later*)  
 [DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true) (*Unity 5.0 or later*)  
