@@ -10,6 +10,7 @@ Adds a context menu in the Scene Panel, which will activate in case one or more 
 
 #Scenes Panel
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
+*Unity 5.3 or later - Requires Core libraries*  
 **Open it from "*Tools > Demigiant > Scenes Panel*"**  
 A dockable panel with all scenes in the build.
 
