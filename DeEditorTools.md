@@ -1,6 +1,6 @@
 #DeEditorTools
 
-> [[Download|Downloads]] (*Unity 5.3 or later*)  
+> [[Download|Downloads]]  
 
 #Scene Context Menu
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)  
