@@ -22,12 +22,11 @@ Audio manager.
 ###Debugging
 *Requires Core libraries*  
 A barebone debug library, which I plan to expand later.
-###DeEditorTools (Unity 5.3 or later)
+###DeEditorTools (Unity 5.3 or later) - [[Wiki Page|DeEditorTools_ScenesPanel]]
 *Requires Core libraries*  
-Miscellaneous editor panels.
-#####DeEditorTools > Scenes Panel - [[Wiki Page|DeEditorTools_ScenesPanel]]
+Miscellaneous editor panels and an extra SceneView context menu.  
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
-A dockable panel with all scenes in the build. You can click them directly to switch to the given scene, or use a toggle to enable/disable each.
 ###DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
 ###DeInspektor (Unity 5.3 or later) - [[Wiki Page|DeInspektor]]
