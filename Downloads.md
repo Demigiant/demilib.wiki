@@ -7,15 +7,15 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 
 #Downloads
 ##Complete version
-[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true)
+[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*Unity 5.3 or later*)
 ##Core only
-[DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true)
+[DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true) (*Unity 4.6 or later*)
 ##Separate Configurations
 *These configurations include only what you need to run a specific set of tools*
 
-[De2D (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/De2D_complete.zip?raw=true)  
-[DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (also requires [DOTween](http://dotween.demigiant.com/) to be installed)  
-[DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true)  
-[DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true)  
-[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true)  
-[DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true)  
+[De2D (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/De2D_complete.zip?raw=true) (*Unity 5.0 or later*)  
+[DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (*Unity 5.0 or later*) (also requires [DOTween](http://dotween.demigiant.com/) to be installed)  
+[DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true) (*Unity 5.3 or later*)  
+[DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true) (*Unity 5.0 or later*)  
+[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true) (*Unity 5.0 or later*)  
+[DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true) (*Unity 5.0 or later*)  
