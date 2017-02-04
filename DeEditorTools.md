@@ -2,6 +2,12 @@
 
 > [[Download|Downloads]]  
 
+#DeHierarchy
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)  
+**Hierarchy context menu (with options in Unity's Preferences).**  
+Adds a context menu on Hierarchy's GameObjects, that allows to choose an evidence color.  
+The required color data is stored inside a ":: DeHierarchy ::" object added to the Scene, which will not be included in your builds, and which you can choose to hide (using the "Hide DeHierarchy Object" option in DeEditorTools Preferences).
+
 #Scene Context Menu
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)  
 **Extra Scene Panel context menu (can be disabled in Unity's Preferences).**  
