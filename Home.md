@@ -25,7 +25,7 @@ A barebone debug library, which I plan to expand later.
 ###DeEditorTools (Unity 5.3 or later) - [[Wiki Page|DeEditorTools]]
 *Requires Core libraries*  
 Miscellaneous editor panels, an extra SceneView context menu, and options to color and apply icons to objects in the Hierarchy.  
-![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
 ###DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
