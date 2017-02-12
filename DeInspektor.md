@@ -25,6 +25,7 @@ Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attr
 
 #Class Attributes
 *Used over class declarations. Only one attribute of the same type per class.*  
+**[DeComponentDescription]** Shows the given description in a text above any other Component element, including the Script reference.  
 **[DeScriptExecutionOrder]** Allows to set the script execution order of a MonoBehaviour directly via code.
 
 #Decorator Attributes
