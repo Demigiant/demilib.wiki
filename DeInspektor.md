@@ -49,6 +49,7 @@ Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attr
 **[DeColoredLabel]** Colors the label (text and background) of the property.  
 **[DeConditional]** Hides or disables a property based on the given conditions.  
 **[DeEmptyAlert]** Only for object references or strings: marks them in red if empty or null.  
+**[DeRange]** Works like Unity's Range attribute, but has extra options for display and label, plus also works with DemiLib's Range structs.  
 **[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
 
 #Method Attributes
