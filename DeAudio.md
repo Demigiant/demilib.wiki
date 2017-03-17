@@ -10,7 +10,7 @@
 A simple and straightforward Audio manager, which manages and automatically deals with the creation of required *AudioSources* (according to the options you set), and comes with global/group/clip volume controls, fade effects, and more.
 
 ## DeAudioManager
-###Mode A
+### Mode A
 Store it as a prefab and load it at runtime. Used to create and setup all the audio groups (DeAudioGroup) you will use.
 ### Mode B
 If you don't care about having separate audio groups, just call `DeAudioManager.Init()` to initialize it, and then `DeAudioManager.Play(parameters)` to play an audio file in the default global group.
