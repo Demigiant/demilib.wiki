@@ -4,33 +4,33 @@ Developed by Daniele Giardini - http://www.demigiant.com
 
 **You can get it all, or only single configurations, from the [[downloads section|Downloads]].**
 
-##Core libraries (Unity 4.6 or later)
-####DemiEditor
+## Core libraries (Unity 4.6 or later)
+#### DemiEditor
 A library with various UnityEditor utils, plus GUI methods to draw nicer Editor Inspectors/Panels
-####DemiLib
+#### DemiLib
 Integrates with DemiEditor to allow customization of colors. Uses custom Skin and Color structs that return the correct value depending on Unity's skin (normal or dark)
 
-##Extra libraries (Unity 5 or later)
+## Extra libraries (Unity 5 or later)
 Extra Libraries are independent from each other, but may require the Core libraries (DemiLib and DemiEditor).
-###De2D - [[Wiki Page|De2D]]
+### De2D - [[Wiki Page|De2D]]
 *Requires Core libraries*  
 Miscellaneous components useful for 2D (like De2DCamera and De2DAutosorter).
-###DeAudio/DeAudioEditor - [[Wiki Page|DeAudio]]
+### DeAudio/DeAudioEditor - [[Wiki Page|DeAudio]]
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeAudioManager_inspector.png)  
 *Requires Core libraries and DOTween*  
 Audio manager.
-###Debugging
+### Debugging
 *Requires Core libraries*  
 A barebone debug library, which I plan to expand later.
-###DeEditorTools (Unity 5.3 or later) - [[Wiki Page|DeEditorTools]]
+### DeEditorTools (Unity 5.3 or later) - [[Wiki Page|DeEditorTools]]
 *Requires Core libraries*  
 Miscellaneous editor panels, an extra SceneView context menu, and options to color and apply icons to objects in the Hierarchy.  
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
-###DeExtensions
+### DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
-###DeInspektor (Unity 5.3 or later) - [[Wiki Page|DeInspektor]]
+### DeInspektor (Unity 5.3 or later) - [[Wiki Page|DeInspektor]]
 *Requires Core libraries*  
 A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
-###DeUtils
+### DeUtils
 Miscellaneous runtime utilities. Very barebone for now.
