@@ -1,14 +1,14 @@
-#Instructions
+# Instructions
 - Unpack the content of the ZIP you download as it is in your Unity project, so that it ends inside a Demigiant directory. You can move it around, but always keep Demigiant and DemiLib stuff inside the same directory, so you won't end up having multiple copies of the same packages lying around (in case you're using other Demigiant stuff like DOTween).
 - If later you want to add more DemiLib stuff/configurations, just overwrite the existing DemiLib directory in your project with the one you'll find inside the ZIP.
 
 **IMPORTANT**  
 If you have **DOTween Pro** in your project, and you're importing a configuration that requires DemiLib core, first delete (not simply overwrite) the DemiLib folder that DOTween Pro already put in your project, since it might be an old version with a different directory layout.
 
-#Downloads
-##Complete version
+# Downloads
+## Complete version
 [DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*Unity 5.3 or later*)
-##Core only
+## Core only
 [DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true) (*Unity 4.6 or later*)
 ##Separate Configurations
 *These configurations include only what you need to run a specific set of tools*
