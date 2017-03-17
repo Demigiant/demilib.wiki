@@ -1,4 +1,4 @@
-#DeAudio + DeAudioEditor
+# DeAudio + DeAudioEditor
 
 > [[Download|Downloads]]
 
@@ -9,12 +9,12 @@
 
 A simple and straightforward Audio manager, which manages and automatically deals with the creation of required *AudioSources* (according to the options you set), and comes with global/group/clip volume controls, fade effects, and more.
 
-##DeAudioManager
+## DeAudioManager
 ###Mode A
 Store it as a prefab and load it at runtime. Used to create and setup all the audio groups (DeAudioGroup) you will use.
-###Mode B
+### Mode B
 If you don't care about having separate audio groups, just call `DeAudioManager.Init()` to initialize it, and then `DeAudioManager.Play(parameters)` to play an audio file in the default global group.
-###Mode C
+### Mode C
 Create a DeAudioManager with a selection of groups and options completely via API at runtime, using `DeAudioManager.Init(DeAudioGroup[] audioGroups)`.  
 ```csharp
 // Example
@@ -26,10 +26,10 @@ DeAudioManager.Init(new[] {
 });
 ```
 
-##DeAudioClipData
+## DeAudioClipData
 You can use *DeAudioClipData* objects in your classes to store more info about an audio file (like volume, pitch, and DeAudioGroup). If public and inside a MonoBehaviour, the default Inspector will render them in a special mode that shows all available properties.
 
-##API
+## API
 *I'll write more about it later, but Intellisense will help you for now, so here's just the basics.*
 
 *DeAudioManager* has a bunch of static methods to control global settings, groups, or clips. You can also directly use methods on sound groups (*DeAudioGroup*) or sources (*DeAudioSource*).
