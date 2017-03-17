@@ -1,26 +1,26 @@
-#DeEditorTools
+# DeEditorTools
 
 > [[Download|Downloads]]  
 
-#DeHierarchy
+# DeHierarchy
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)  
 **Hierarchy context menu (with options in Unity's Preferences).**  
 Adds a context menu on Hierarchy's GameObjects, that allows to choose an evidence color and icon.  
 The required color data is stored inside a ":: DeHierarchy ::" object added to the Scene, which will not be included in your builds, and which you can choose to hide (using the "Hide DeHierarchy GameObject" option in DeEditorTools Preferences).  
 **NOTE:** if you're using [QHierarchy](https://www.assetstore.unity3d.com/en/#!/content/28577) (*and if you're not you should, because it's awesome*), know that DeHierarchy is made to go along with it pretty nicely ;)
 
-#Scene Context Menu
+# Scene Context Menu
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)  
 **Extra Scene Panel context menu (can be disabled in Unity's Preferences).**  
 Adds a context menu in the Scene Panel, which will activate in case one or more SpriteRenderes are selected and the user right-clicks in the Scene. Comes with the following features:
 + **Align to [camera]:** shows all orthographic cameras, with submenus that allow to align the selected sprites to the camera bounds.
 
-#Scenes Panel
+# Scenes Panel
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
 **Open it from "*Tools > Demigiant > Scenes Panel*"**  
 A dockable panel with all scenes in the build.
 
-##Features
+## Features
 - Evidences the currently open editor scene when in Normal mode, and the currently loaded one when in Play mode
 - Click a scene to switch to the given scene (or load it if in play mode)
 - Click the index toggle to enable/disable a scene in the build
