@@ -50,7 +50,9 @@ Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attr
 **[DeConditional]** Hides or disables a property based on the given conditions.  
 **[DeEmptyAlert]** Only for object references or strings: marks them in red if empty or null.  
 **[DeImagePreview]** Only for sprites/textures: shows a bigger image preview than Unity's default.  
+**[DeLayer]** If assigned to an int value, shows a popup to assign it a Layer index.  
 **[DeRange]** Works like Unity's Range attribute, but has extra options for custom label, plus also works with DemiLib's Range structs.  
+**[DeSortingLayer]** If assigned to an int value, shows a popup to assign it a SortingLayer index.  
 **[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
 
 # Method Attributes
