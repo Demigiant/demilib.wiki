@@ -56,5 +56,5 @@ Import the `DG.DeInspektor.Attributes` namespace and you're good to go. All attr
 **[DeToggle]** Shows a toggle button instead of the usual checkbox, with options for positioning.  
 
 # Method Attributes
-*Used over methods. Multiple attributes of the same type are allowed.*  
+*Used over methods (public, private, static or dynamic). Multiple attributes of the same type are allowed.*  
 **[DeMethodButton]** Draws a button that calls the given method with the given parameters. Can be placed multiple times over the same method (in case you want to call it with different parameters).
