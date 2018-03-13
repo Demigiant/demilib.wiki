@@ -9,7 +9,7 @@ Adds a context menu on Hierarchy's GameObjects, that allows to choose an evidenc
 The required color data is stored inside a ":: DeHierarchy ::" object added to the Scene, which will not be included in your builds, and which you can choose to hide (using the "Hide DeHierarchy GameObject" option in DeEditorTools Preferences).  
 **NOTE:** if you're using [QHierarchy](https://www.assetstore.unity3d.com/en/#!/content/28577) (*and if you're not you should, because it's awesome*), know that DeHierarchy is made to go along with it pretty nicely ;)
 
-# DeHierarchy
+# DeProject
 **Project context menu.**  
 Same as DeHierarchy, but allows to set colors and overlay icons of Project folders. Stores its settings inside this file: "Assets/-DeProjectData.asset" 
 
