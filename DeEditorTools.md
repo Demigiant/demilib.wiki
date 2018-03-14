@@ -10,6 +10,7 @@ The required color data is stored inside a ":: DeHierarchy ::" object added to t
 **NOTE:** if you're using [QHierarchy](https://www.assetstore.unity3d.com/en/#!/content/28577) (*and if you're not you should, because it's awesome*), know that DeHierarchy is made to go along with it pretty nicely ;)
 
 # DeProject
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deProject_01.gif)  
 **Project context menu.**  
 Same as DeHierarchy, but allows to set colors and overlay icons of Project folders. Stores its settings inside the "-DeProjectData.asset" file in your project's Assets folder.   
 
