@@ -12,7 +12,8 @@ The required color data is stored inside a ":: DeHierarchy ::" object added to t
 # DeProject
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deProject_01.gif)  
 **Project context menu.**  
-Same as DeHierarchy, but allows to set colors and overlay icons of Project folders. Stores its settings inside the "-DeProjectData.asset" file in your project's Assets folder.   
+Same as DeHierarchy, but allows to set colors and overlay icons of Project folders (with full undo/redo support).   
+Stores its data inside the "-DeProjectData.asset" file in your project's Assets folder (which you can delete to reset all project folders colors/icons).   
 
 # Scene Context Menu
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_sceneContextMenu_align.gif)  
