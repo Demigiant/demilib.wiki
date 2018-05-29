@@ -27,7 +27,7 @@ A barebone debug library, which I plan to expand later.
 Miscellaneous editor panels, an extra SceneView context menu, and options to color and apply icons to objects in the Hierarchy and folders in the Project.   
 
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)
-![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deProject_01.gif)
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deProject_02.gif)
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_scenespanel.png)  
 ### DeExtensions
 Miscellaneous runtime extensions. Very barebone for now.
