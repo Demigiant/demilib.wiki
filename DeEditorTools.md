@@ -33,3 +33,8 @@ A dockable panel with all scenes in the build.
 - Shift + click a scene to load it as additive
 - Right-click a scene to ping it in the Project Panel and also store its name in the clipboard
 - Add, delete and reorder scenes directly from the panel
+
+# Simple Build Panel
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_buildpanel.png)  
+**Open it from "*Tools > Demigiant > Simple Build Panel*"**  
+A dockable panel that allows to setup and run multiple builds at once.
