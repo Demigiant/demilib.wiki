@@ -22,7 +22,7 @@ Audio manager.
 ### Debugging
 *Requires Core libraries*  
 A barebone debug library, which I plan to expand later.
-### DeEditorTools (Unity 5.4 or later) - [[Wiki Page|DeEditorTools]]
+### DeEditorTools (Unity 2018.1 or later) - [[Wiki Page|DeEditorTools]]
 *Requires Core libraries*  
 Miscellaneous editor panels, an extra SceneView context menu, and options to color and apply icons to objects in the Hierarchy and folders in the Project.   
 
