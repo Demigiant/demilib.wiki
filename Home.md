@@ -6,7 +6,8 @@ Developed by Daniele Giardini - http://www.demigiant.com
 
 ## Core libraries (Unity 4.6 or later)
 #### DemiEditor
-A library with various UnityEditor utils, plus GUI methods to draw nicer Editor Inspectors/Panels
+A library with various UnityEditor utils, plus GUI methods to draw nicer Editor Inspectors/Panels.   
+**IMPORTANT:** Before using any DeGUI method be sure to initialize DeGUI by calling `DeGUI.BeginGUI()`.
 #### DemiLib
 Integrates with DemiEditor to allow customization of colors. Uses custom Skin and Color structs that return the correct value depending on Unity's skin (normal or dark)
 
