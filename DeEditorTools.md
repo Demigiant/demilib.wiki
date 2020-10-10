@@ -3,11 +3,12 @@
 > [[Download|Downloads]]  
 
 # DeHierarchy
+![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeHierarchy_sample_explained.png)  
+(this is an old gif: now it's cooler :P)   
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deHierarchy_colors.gif)  
 **Hierarchy context menu (with options in Unity's Preferences).**  
-Adds a context menu on Hierarchy's GameObjects, that allows to choose an **evidence color**, **icon** and eventual **top/bottom separator** for a _GameObject_.  
+Adds a context menu on Hierarchy's GameObjects, that allows to choose an **evidence color**, **icon** and eventual **top/bottom separator** for a _GameObject_. You can also activate other options like **evidencing GameObjects that contain custom Components**.  
 The required color data is stored inside a ":: DeHierarchy ::" object added to the Scene, which will not be included in your builds, and which you can choose to hide (using the "Hide DeHierarchy GameObject" option in DeEditorTools Preferences).  
-**NOTE:** if you're using [QHierarchy](https://assetstore.unity.com/packages/tools/utilities/qhierarchy-28577) (*and if you're not you should, because it's awesome*), know that DeHierarchy is made to go along with it pretty nicely ;)
 
 # DeProject
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/animated/DeEditorTools_deProject_02.gif)  
