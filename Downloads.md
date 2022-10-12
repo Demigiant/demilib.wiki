@@ -7,7 +7,7 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 
 # Downloads
 ## Complete version
-[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*Unity 2018.1 or later*)
+[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*Unity 2019.4 or later*)
 ## Core only
 [DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true) (*Unity 5.4 or later*)
 ## Separate Configurations
