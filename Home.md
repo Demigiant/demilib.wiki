@@ -33,7 +33,7 @@ Miscellaneous editor panels, an extra SceneView context menu, and options to col
 ![](https://raw.githubusercontent.com/Demigiant/demilib/develop/screenshots/DeEditorTools_buildpanel.png)   
 ### DeExtensions (min Unity 5.6.7)
 Miscellaneous runtime extensions. Very barebone for now.
-### DeInspektor (Unity 5.4 or later) - [[Wiki Page|DeInspektor]]
+### DeInspektor (min Unity 5.6.7) - [[Wiki Page|DeInspektor]]
 *Requires Core libraries*  
 A series of class/property/decorator attributes to make nicer Inspectors or to set class options.
 ### DeUtils (min Unity 5.6.7)
