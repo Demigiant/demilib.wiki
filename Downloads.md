@@ -7,15 +7,15 @@ If you have **DOTween Pro** in your project, and you're importing a configuratio
 
 # Downloads
 ## Complete version
-[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*Unity 2019.4 or later*)
+[DemiLib Full](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Complete.zip?raw=true) (*min Unity 2018.4.0*)
 ## Core only
-[DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true) (*Unity 5.4 or later*)
+[DemiLib Core (includes DeGUI libraries)](https://github.com/Demigiant/demilib/blob/develop/downloads/DemiLib_Core.zip?raw=true) (*min Unity 5.6.7*)
 ## Separate Configurations
 *These configurations include only what you need to run a specific set of tools*
 
-[De2D (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/De2D_complete.zip?raw=true) (*Unity 2019.4 or later*)  
+[De2D (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/De2D_complete.zip?raw=true) (*min Unity 5.6.7*)  
 [DeAudio (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeAudio_complete%20(requires%20DOTween).zip?raw=true) (*Unity 5.6 or later*) (also requires [DOTween](http://dotween.demigiant.com/) to be installed)  
-[DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true) (*Unity 2018.1 or later*)  
-[DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true) (*Unity 5.6 or later*)  
-[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true) (*Unity 5.6 or later*)  
-[DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true) (*Unity 5.4 or later*)  
+[DeEditorTools (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeEditorTools_complete.zip?raw=true) (*min Unity 2018.4.0*)  
+[DeExtensions](https://github.com/Demigiant/demilib/blob/develop/downloads/DeExtensions_complete.zip?raw=true) (*min Unity 5.6.7*)  
+[DeInspektor (includes Core)](https://github.com/Demigiant/demilib/blob/develop/downloads/DeInspektor_complete.zip?raw=true) (*min Unity 5.6.7*)  
+[DeUtils](https://github.com/Demigiant/demilib/blob/develop/downloads/DeUtils_complete.zip?raw=true) (*min Unity 5.6.7*)  
